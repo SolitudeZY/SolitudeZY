@@ -71,7 +71,7 @@
 ## 📊 一点数据
 
 - **23** 个公开原创仓库（不含 fork）
-- [**QuickModel**](https://github.com/SolitudeZY/QuickModel) **41★** 与 [**OpinionLens**](https://github.com/SolitudeZY/OpinionLens) **38★**，是目前关注度最高的两个仓库
+- [**QuickModel**](https://github.com/SolitudeZY/QuickModel) **41★** 与 [**OpinionLens**](https://github.com/SolitudeZY/OpinionLens) **42★**，是目前关注度最高的两个仓库
 - **4** 类视觉任务在端侧跑通过：目标检测、语义分割、旋转框（OBB）、跨帧追踪
 - **1** 条完整链路：`数据准备 → 训练 → ONNX → INT8 量化 → 拆头 → RK3576 推理 → 告警上报`
 
