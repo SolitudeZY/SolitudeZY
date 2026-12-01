@@ -41,7 +41,7 @@
 | 项目 | 说明 |
 | --- | --- |
 | [**QuickModel**](https://github.com/SolitudeZY/QuickModel) ⭐41 | 通用桌面 Agent：把便宜模型用在日常，把强模型留给硬活 |
-| [**OpinionLens**](https://github.com/SolitudeZY/OpinionLens) ⭐38 | 舆见：社媒舆情监测与 AI 报告桌面端（Electron + FastAPI + MediaCrawler） |
+| [**OpinionLens**](https://github.com/SolitudeZY/OpinionLens) ⭐42 | 舆见：社媒舆情监测与 AI 报告桌面端（Electron + FastAPI + MediaCrawler） |
 | [**qwen_fine_tuning**](https://github.com/SolitudeZY/qwen_fine_tuning) | Qwen-VL 两阶段微调：先 grounding 再结构化 JSON，识别边防护/基坑围挡等违规场景 |
 | [**qwen-redetect**](https://github.com/SolitudeZY/qwen-redetect) | Qwen-VL 视频/图像识别复核服务，Go API + 内置 Web 复核台 |
 
