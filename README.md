@@ -9,7 +9,7 @@
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-我做的东西大多指向同一件事：**把"看得懂"的模型，塞进"用得起"的设备里。** 从数据准备、训练、量化、拆头，到板端拉流推理和告警上报，这条链路我自己走通，也自己在工地上被它坑过。
+**模型能跑通，和能在现场用，是两件事。** 滑坡、锥桶、裂缝这些检测，从标注、训练、量化、拆头，到 RK3576 上拉流推理和告警上报，整条链路我自己走过一遍；真落地了才发现，现场报的问题一半在算法，一半在摄像头和网络。
 
 ---
 
@@ -40,8 +40,8 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| [**QuickModel**](https://github.com/SolitudeZY/QuickModel) ⭐41 | 通用桌面 Agent：把便宜模型用在日常，把强模型留给硬活 |
-| [**OpinionLens**](https://github.com/SolitudeZY/OpinionLens) ⭐42 | 舆见：社媒舆情监测与 AI 报告桌面端（Electron + FastAPI + MediaCrawler） |
+| [**QuickModel**](https://github.com/SolitudeZY/QuickModel) ![stars](https://img.shields.io/github/stars/SolitudeZY/QuickModel?style=flat-square) | 通用桌面 Agent：把便宜模型用在日常，把强模型留给硬活 |
+| [**OpinionLens**](https://github.com/SolitudeZY/OpinionLens) ![stars](https://img.shields.io/github/stars/SolitudeZY/OpinionLens?style=flat-square) | 舆见：社媒舆情监测与 AI 报告桌面端（Electron + FastAPI + MediaCrawler） |
 | [**qwen_fine_tuning**](https://github.com/SolitudeZY/qwen_fine_tuning) | Qwen-VL 两阶段微调：先 grounding 再结构化 JSON，识别边防护/基坑围挡等违规场景 |
 | [**qwen-redetect**](https://github.com/SolitudeZY/qwen-redetect) | Qwen-VL 视频/图像识别复核服务，Go API + 内置 Web 复核台 |
 
@@ -71,7 +71,7 @@
 ## 📊 一点数据
 
 - **23** 个公开原创仓库（不含 fork）
-- [**QuickModel**](https://github.com/SolitudeZY/QuickModel) **41★** 与 [**OpinionLens**](https://github.com/SolitudeZY/OpinionLens) **42★**，是目前关注度最高的两个仓库
+- [**QuickModel**](https://github.com/SolitudeZY/QuickModel) ![stars](https://img.shields.io/github/stars/SolitudeZY/QuickModel?style=flat-square) 与 [**OpinionLens**](https://github.com/SolitudeZY/OpinionLens) ![stars](https://img.shields.io/github/stars/SolitudeZY/OpinionLens?style=flat-square)，是目前关注度最高的两个仓库
 - **4** 类视觉任务在端侧跑通过：目标检测、语义分割、旋转框（OBB）、跨帧追踪
 - **1** 条完整链路：`数据准备 → 训练 → ONNX → INT8 量化 → 拆头 → RK3576 推理 → 告警上报`
 
