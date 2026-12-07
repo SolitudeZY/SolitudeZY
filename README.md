@@ -1,15 +1,14 @@
 # Hi, I'm Solitude_ZY 👋
 
-> **让模型真正跑起来——最好跑在摄像头后面那块巴掌大的板子上。**
+> **喜欢AI视觉及边缘部署、Agent技术、网络安全**
 
-智能科学与技术 · 计算机视觉 / 边缘端部署 / 多模态大模型应用
+计算机视觉 / 边缘端部署 / 多模态大模型应用
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**模型能跑通，和能在现场用，是两件事。** 滑坡、锥桶、裂缝这些检测，从标注、训练、量化、拆头，到 RK3576 上拉流推理和告警上报，整条链路我自己走过一遍；真落地了才发现，现场报的问题一半在算法，一半在摄像头和网络。
 
 ---
 
